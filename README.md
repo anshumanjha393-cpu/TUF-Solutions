@@ -16,7 +16,7 @@
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [21. 3 Sum](./DSA/General/3-sum) | [Solution-2](./DSA/General/3-sum/Solution-2.java) [JAVA](./DSA/General/3-sum/solution.java) [Solution-4](./DSA/General/3-sum/Solution-4.java) | ⚪ Unspecified | `General` | `2026-12-01` |
+| 0001 | [21. 3 Sum](./DSA/General/3-sum) | [Solution-2](./DSA/General/3-sum/Solution-2.java) [Solution-4](./DSA/General/3-sum/Solution-4.java) [JAVA](./DSA/General/3-sum/solution.java) | ⚪ Unspecified | `General` | `2026-12-01` |
 | 0002 | [169. 4 Sum](./DSA/General/4-sum) | [Solution-2](./DSA/General/4-sum/Solution-2.java) [JAVA](./DSA/General/4-sum/solution.java) | ⚪ Unspecified | `General` | `2026-10-27` |
 | 0003 | [139. Aggressive Cows](./DSA/General/aggressive-cows) | [Solution-2](./DSA/General/aggressive-cows/Solution-2.java) [pjb](./DSA/General/aggressive-cows/pjb.java) | ⚪ Unspecified | `General` | `2026-11-25` |
 | 0004 | [154. Book Allocation Problem](./DSA/General/book-allocation-problem) | [Solution-3](./DSA/General/book-allocation-problem/Solution-3.java) | ⚪ Unspecified | `General` | `2026-11-26` |
@@ -44,7 +44,7 @@
 | 0026 | [296. Highest Occurring Element in an Array](./DSA/Arrays/highest-occurring-element-in-an-array) | [Solution-3](./DSA/Arrays/highest-occurring-element-in-an-array/Solution-3.java) | ⚪ Unspecified | `Arrays` | `2026-11-01` |
 | 0027 | [32. Inorder Traversal](./DSA/Trees/inorder-traversal) | [JAVA](./DSA/Trees/inorder-traversal/solution.java) | ⚪ Unspecified | `Trees` | `2026-10-26` |
 | 0028 | [252. Isomorphic Strings](./DSA/Strings/isomorphic-string) | [JAVA](./DSA/Strings/isomorphic-string/solution.java) | ⚪ Unspecified | `Strings` | `2026-10-19` |
-| 0029 | [12. Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [JAVA](./DSA/General/kadane's-algorithm/solution.java) | ⚪ Unspecified | `General` | `2026-10-13` |
+| 0029 | [12. Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [JAVA](./DSA/General/kadane's-algorithm/solution.java) [Solution-1](./DSA/General/kadane's-algorithm/Solution-1.java) | ⚪ Unspecified | `General` | `2026-12-01` |
 | 0030 | [91. Koko eating bananas](./DSA/General/koko-eating-bananas) | [Solution-3](./DSA/General/koko-eating-bananas/Solution-3.java) | ⚪ Unspecified | `General` | `2026-11-22` |
 | 0031 | [367. Kth Missing Positive Number](./DSA/General/kth-missing-positive-number) | [Solution-3](./DSA/General/kth-missing-positive-number/Solution-3.java) [JAVA](./DSA/General/kth-missing-positive-number/solution.java) | ⚪ Unspecified | `General` | `2026-11-24` |
 | 0032 | [702. Largest Element](./DSA/General/largest-element) | [Solution-2](./DSA/General/largest-element/Solution-2.java) | ⚪ Unspecified | `General` | `2026-11-29` |
