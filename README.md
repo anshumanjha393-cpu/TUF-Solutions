@@ -82,7 +82,7 @@
 | 0064 | [79. Longest Common Prefix](./DSA/General/longest-common-prefix) | [Solution-3](./DSA/General/longest-common-prefix/Solution-3.java) [Solution-4](./DSA/General/longest-common-prefix/Solution-4.java) | ⚪ Unspecified | `General` | `2026-10-20` |
 | 0065 | [97. Longest Consecutive Sequence in an Array](./DSA/Arrays/longest-consecutive-sequence-in-an-array) | [Solution-3](./DSA/Arrays/longest-consecutive-sequence-in-an-array/Solution-3.java) | ⚪ Unspecified | `Arrays` | `2026-11-19` |
 | 0066 | [729. Lower Bound](./DSA/General/lower-bound-) | [JAVA](./DSA/General/lower-bound-/solution.java) | ⚪ Unspecified | `General` | `2026-10-14` |
-| 0067 | [184. M Coloring Problem](./DSA/Backtracking/m-coloring-problem) | [Solution-2](./DSA/Backtracking/m-coloring-problem/Solution-2.java) | ⚪ Unspecified | `Backtracking` | `2026-12-15` |
+| 0067 | [184. M Coloring Problem](./DSA/Backtracking/m-coloring-problem) | [Solution-2](./DSA/Backtracking/m-coloring-problem/Solution-2.java) [Solution-3](./DSA/Backtracking/m-coloring-problem/Solution-3.java) | ⚪ Unspecified | `Backtracking` | `2026-12-15` |
 | 0068 | [83. Majority Element-I](./DSA/General/majority-element-i) | [JAVA](./DSA/General/majority-element-i/solution.java) | ⚪ Unspecified | `General` | `2026-10-12` |
 | 0069 | [119. Majority Element-II](./DSA/General/majority-element-ii) | [JAVA](./DSA/General/majority-element-ii/solution.java) | ⚪ Unspecified | `General` | `2026-10-22` |
 | 0070 | [48. Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [JAVA](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-23` |
@@ -95,7 +95,7 @@
 | 0077 | [1049. Painter's Partition](./DSA/General/painters-partition) | [Solution-2](./DSA/General/painters-partition/Solution-2.java) | ⚪ Unspecified | `General` | `2026-11-26` |
 | 0078 | [895. Palindrome Check](./DSA/Strings/palindrome-check) | [Solution-2](./DSA/Strings/palindrome-check/Solution-2.java) | ⚪ Unspecified | `Strings` | `2026-11-02` |
 | 0079 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [Solution-2](./DSA/Strings/palindrome-number/Solution-2.java) | ⚪ Unspecified | `Strings` | `2026-11-04` |
-| 0080 | [136. Palindrome partitioning](./DSA/Backtracking/palindrome-partitioning) | [JAVA](./DSA/Backtracking/palindrome-partitioning/solution.java) [Solution-2](./DSA/Backtracking/palindrome-partitioning/Solution-2.java) | ⚪ Unspecified | `Backtracking` | `2026-12-15` |
+| 0080 | [136. Palindrome partitioning](./DSA/Backtracking/palindrome-partitioning) | [Solution-2](./DSA/Backtracking/palindrome-partitioning/Solution-2.java) [JAVA](./DSA/Backtracking/palindrome-partitioning/solution.java) | ⚪ Unspecified | `Backtracking` | `2026-12-15` |
 | 0081 | [161. Pascal's Triangle I](./DSA/Arrays/pascals-triangle-i) | [JAVA](./DSA/Arrays/pascals-triangle-i/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-13` |
 | 0082 | [378. Pascal's Triangle II](./DSA/Arrays/pascals-triangle-ii) | [JAVA](./DSA/Arrays/pascals-triangle-ii/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-14` |
 | 0083 | [Pascals Triangle Iii](./DSA/Arrays/pascals-triangle-iii) | [JAVA](./DSA/Arrays/pascals-triangle-iii/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-14` |
