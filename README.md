@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **138** | 0 | 138 | 0 | `2026-12-18` |
+| **139** | 0 | 139 | 0 | `2026-12-18` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (138)
+### DSA (139)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -28,7 +28,7 @@
 | 0010 | [278. Check if String is Palindrome or Not](./DSA/Strings/check-if-string-is-palindrome-or-not-) | [JAVA](./DSA/Strings/check-if-string-is-palindrome-or-not-/solution.java) | ⚪ Unspecified | `Strings` | `2026-12-06` |
 | 0011 | [937. Check if the Number is Armstrong](./DSA/General/check-if-the-number-if-armstrong) | [Solution-3](./DSA/General/check-if-the-number-if-armstrong/Solution-3.java) | ⚪ Unspecified | `General` | `2026-11-20` |
 | 0012 | [996. Check if there exists a subsequence with sum K](./DSA/General/check-if-there-exists-a-subsequence-with-sum-k) | [JAVA](./DSA/General/check-if-there-exists-a-subsequence-with-sum-k/solution.java) | ⚪ Unspecified | `General` | `2026-12-08` |
-| 0013 | [134. Clone a LL with random and next pointer](./DSA/Linked-List/clone-a-ll-with-random-and-next-pointer) | [JAVA](./DSA/Linked-List/clone-a-ll-with-random-and-next-pointer/solution.java) [Solution-2](./DSA/Linked-List/clone-a-ll-with-random-and-next-pointer/Solution-2.java) | ⚪ Unspecified | `Linked-List` | `2026-12-18` |
+| 0013 | [134. Clone a LL with random and next pointer](./DSA/Linked-List/clone-a-ll-with-random-and-next-pointer) | [Solution-2](./DSA/Linked-List/clone-a-ll-with-random-and-next-pointer/Solution-2.java) [JAVA](./DSA/Linked-List/clone-a-ll-with-random-and-next-pointer/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-18` |
 | 0014 | [26. Combination Sum](./DSA/Recursion/combination-sum) | [Solution-2](./DSA/Recursion/combination-sum/Solution-2.java) | ⚪ Unspecified | `Recursion` | `2026-12-09` |
 | 0015 | [111. Combination Sum II](./DSA/Recursion/combination-sum-ii) | [Solution-2](./DSA/Recursion/combination-sum-ii/Solution-2.java) | ⚪ Unspecified | `Recursion` | `2026-12-09` |
 | 0016 | [256. Combination Sum III](./DSA/Recursion/combination-sum-iii) | [JAVA](./DSA/Recursion/combination-sum-iii/solution.java) | ⚪ Unspecified | `Recursion` | `2026-12-10` |
@@ -62,98 +62,99 @@
 | 0044 | [340. Find the smallest divisor](./DSA/General/find-the-smallest-divisor) | [JAVA](./DSA/General/find-the-smallest-divisor/solution.java) | ⚪ Unspecified | `General` | `2026-11-23` |
 | 0045 | [220. Find the starting point in LL](./DSA/Linked-List/find-the-starting-point-in-ll) | [Solution-1](./DSA/Linked-List/find-the-starting-point-in-ll/Solution-1.java) [JAVA](./DSA/Linked-List/find-the-starting-point-in-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
 | 0046 | [279. First and last occurrence](./DSA/General/first-and-last-occurrence) | [Solution-1](./DSA/General/first-and-last-occurrence/Solution-1.java) [Solution-3](./DSA/General/first-and-last-occurrence/Solution-3.java) | ⚪ Unspecified | `General` | `2026-10-28` |
-| 0047 | [899. Floor and Ceil in Sorted Array](./DSA/Arrays/floor-and-ceil-in-sorted-array) | [JAVA](./DSA/Arrays/floor-and-ceil-in-sorted-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-15` |
-| 0048 | [693. GCD of Two Numbers](./DSA/General/gcd-of-two-numbers) | [JAVA](./DSA/General/gcd-of-two-numbers/solution.java) | ⚪ Unspecified | `General` | `2026-11-19` |
-| 0049 | [924. Generate Binary Strings Without Consecutive 1s](./DSA/Strings/generate-binary-strings-without-consecutive-1s) | [Solution-1](./DSA/Strings/generate-binary-strings-without-consecutive-1s/Solution-1.java) [Solution-2](./DSA/Strings/generate-binary-strings-without-consecutive-1s/Solution-2.java) | ⚪ Unspecified | `Binary-Search` | `2026-12-09` |
-| 0050 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [Solution-2](./DSA/Recursion/generate-parentheses/Solution-2.java) | ⚪ Unspecified | `Recursion` | `2026-12-07` |
-| 0051 | [296. Highest Occurring Element in an Array](./DSA/Arrays/highest-occurring-element-in-an-array) | [Solution-3](./DSA/Arrays/highest-occurring-element-in-an-array/Solution-3.java) | ⚪ Unspecified | `Arrays` | `2026-11-01` |
-| 0052 | [32. Inorder Traversal](./DSA/Trees/inorder-traversal) | [JAVA](./DSA/Trees/inorder-traversal/solution.java) | ⚪ Unspecified | `Trees` | `2026-10-26` |
-| 0053 | [927. Insert before given node in Doubly Linked List](./DSA/General/insert-before-given-node-in-dll) | [JAVA](./DSA/General/insert-before-given-node-in-dll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-15` |
-| 0054 | [980. Insert node before head in Doubly Linked List](./DSA/General/insert-node-before-head-in-dll) | [JAVA](./DSA/General/insert-node-before-head-in-dll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-15` |
-| 0055 | [971. Insert node before (kth node) in Doubly Linked List](./DSA/General/insert-node-before-kth-node-in-dll) | [JAVA](./DSA/General/insert-node-before-kth-node-in-dll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-15` |
-| 0056 | [985. Insert node before tail in Doubly Linked List](./DSA/General/insert-node-before-tail-in-dll) | [JAVA](./DSA/General/insert-node-before-tail-in-dll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-15` |
-| 0057 | [941. Insertion at the head of Linked List](./DSA/Linked-List/insertion-at-the-head-of-ll) | [JAVA](./DSA/Linked-List/insertion-at-the-head-of-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-12` |
-| 0058 | [954. Insertion at the Kth position of Linked List](./DSA/Linked-List/insertion-at-the-kth-position-of-ll) | [Solution-2](./DSA/Linked-List/insertion-at-the-kth-position-of-ll/Solution-2.java) | ⚪ Unspecified | `Linked-List` | `2026-12-12` |
-| 0059 | [958. Insertion at the tail of Linked List](./DSA/Linked-List/insertion-at-the-tail-of-ll) | [JAVA](./DSA/Linked-List/insertion-at-the-tail-of-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-12` |
-| 0060 | [967. Insertion before the value X in Linked List](./DSA/Linked-List/insertion-before-the-value-x-in-ll) | [Solution-2](./DSA/Linked-List/insertion-before-the-value-x-in-ll/Solution-2.java) | ⚪ Unspecified | `Linked-List` | `2026-12-12` |
-| 0061 | [252. Isomorphic Strings](./DSA/Strings/isomorphic-string) | [JAVA](./DSA/Strings/isomorphic-string/solution.java) | ⚪ Unspecified | `Strings` | `2026-10-19` |
-| 0062 | [12. Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [Solution-1](./DSA/General/kadane's-algorithm/Solution-1.java) [JAVA](./DSA/General/kadane's-algorithm/solution.java) | ⚪ Unspecified | `General` | `2026-12-01` |
-| 0063 | [91. Koko eating bananas](./DSA/General/koko-eating-bananas) | [Solution-3](./DSA/General/koko-eating-bananas/Solution-3.java) | ⚪ Unspecified | `General` | `2026-11-22` |
-| 0064 | [241. Kth element of 2 sorted arrays](./DSA/Arrays/kth-element-of-2-sorted-arrays) | [Solution-3](./DSA/Arrays/kth-element-of-2-sorted-arrays/Solution-3.java) [JAVA](./DSA/Arrays/kth-element-of-2-sorted-arrays/solution.java) | ⚪ Unspecified | `Arrays` | `2026-12-04` |
-| 0065 | [367. Kth Missing Positive Number](./DSA/General/kth-missing-positive-number) | [Solution-3](./DSA/General/kth-missing-positive-number/Solution-3.java) [JAVA](./DSA/General/kth-missing-positive-number/solution.java) | ⚪ Unspecified | `General` | `2026-11-24` |
-| 0066 | [702. Largest Element](./DSA/General/largest-element) | [Solution-2](./DSA/General/largest-element/Solution-2.java) | ⚪ Unspecified | `General` | `2026-11-29` |
-| 0067 | [341. Largest Odd Number in a String](./DSA/Strings/largest-odd-number-in-a-string) | [Solution-2](./DSA/Strings/largest-odd-number-in-a-string/Solution-2.java) | ⚪ Unspecified | `Strings` | `2026-10-19` |
-| 0068 | [792. LCM of two numbers](./DSA/General/lcm-of-two-numbers) | [Solution-2](./DSA/General/lcm-of-two-numbers/Solution-2.java) | ⚪ Unspecified | `General` | `2026-11-19` |
-| 0069 | [237. Left Rotate Array by K Places](./DSA/Arrays/left-rotate-array) | [Solution-2](./DSA/Arrays/left-rotate-array/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-11-30` |
-| 0070 | [769. Length of loop in LL](./DSA/Linked-List/length-of-loop-in-ll) | [Solution-2](./DSA/Linked-List/length-of-loop-in-ll/Solution-2.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
-| 0071 | [79. Longest Common Prefix](./DSA/General/longest-common-prefix) | [Solution-3](./DSA/General/longest-common-prefix/Solution-3.java) [Solution-4](./DSA/General/longest-common-prefix/Solution-4.java) | ⚪ Unspecified | `General` | `2026-10-20` |
-| 0072 | [97. Longest Consecutive Sequence in an Array](./DSA/Arrays/longest-consecutive-sequence-in-an-array) | [Solution-3](./DSA/Arrays/longest-consecutive-sequence-in-an-array/Solution-3.java) | ⚪ Unspecified | `Arrays` | `2026-11-19` |
-| 0073 | [729. Lower Bound](./DSA/General/lower-bound-) | [JAVA](./DSA/General/lower-bound-/solution.java) | ⚪ Unspecified | `General` | `2026-10-14` |
-| 0074 | [184. M Coloring Problem](./DSA/Backtracking/m-coloring-problem) | [Solution-2](./DSA/Backtracking/m-coloring-problem/Solution-2.java) [Solution-3](./DSA/Backtracking/m-coloring-problem/Solution-3.java) | ⚪ Unspecified | `Backtracking` | `2026-12-15` |
-| 0075 | [83. Majority Element-I](./DSA/General/majority-element-i) | [JAVA](./DSA/General/majority-element-i/solution.java) | ⚪ Unspecified | `General` | `2026-10-12` |
-| 0076 | [119. Majority Element-II](./DSA/General/majority-element-ii) | [JAVA](./DSA/General/majority-element-ii/solution.java) | ⚪ Unspecified | `General` | `2026-10-22` |
-| 0077 | [48. Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [JAVA](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-23` |
-| 0078 | [27. Median of 2 sorted arrays](./DSA/Heaps/median-of-2-sorted-arrays) | [Solution-2](./DSA/Heaps/median-of-2-sorted-arrays/Solution-2.java) [JAVA](./DSA/Heaps/median-of-2-sorted-arrays/solution.java) | ⚪ Unspecified | `Heaps` | `2026-12-04` |
-| 0079 | [65. Merge two Sorted Lists](./DSA/Arrays/merge-sorted-lists-) | [JAVA](./DSA/Arrays/merge-sorted-lists-/solution.java) | ⚪ Unspecified | `Arrays` | `2026-12-16` |
-| 0080 | [1020. Merge Sorting](./DSA/Arrays/merge-sorting) | [Solution-2](./DSA/Arrays/merge-sorting/Solution-2.java) [JAVA](./DSA/Arrays/merge-sorting/solution.java) | ⚪ Unspecified | `Arrays` | `2026-12-11` |
-| 0081 | [146. Merge two sorted arrays without extra space](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space) | [Solution-2](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space/Solution-2.java) [Solution-3](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space/Solution-3.java) [JAVA](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-23` |
-| 0082 | [354. Minimum days to make M bouquets](./DSA/General/minimum-days-to-make-m-bouquets) | [Solution-3](./DSA/General/minimum-days-to-make-m-bouquets/Solution-3.java) | ⚪ Unspecified | `General` | `2026-11-23` |
-| 0083 | [76. N Queen](./DSA/General/n-queen) | [Solution-1](./DSA/General/n-queen/Solution-1.java) [Solution-2](./DSA/General/n-queen/Solution-2.java) [Solution-3](./DSA/General/n-queen/Solution-3.java) | ⚪ Unspecified | `Backtracking` | `2026-12-14` |
-| 0084 | [Next Permutation](./DSA/Recursion/next-permutation) | [JAVA](./DSA/Recursion/next-permutation/solution.java) | ⚪ Unspecified | `Recursion` | `2026-10-16` |
-| 0085 | [1049. Painter's Partition](./DSA/General/painters-partition) | [Solution-2](./DSA/General/painters-partition/Solution-2.java) | ⚪ Unspecified | `General` | `2026-11-26` |
-| 0086 | [895. Palindrome Check](./DSA/Strings/palindrome-check) | [Solution-2](./DSA/Strings/palindrome-check/Solution-2.java) | ⚪ Unspecified | `Strings` | `2026-11-02` |
-| 0087 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [Solution-2](./DSA/Strings/palindrome-number/Solution-2.java) | ⚪ Unspecified | `Strings` | `2026-11-04` |
-| 0088 | [136. Palindrome partitioning](./DSA/Backtracking/palindrome-partitioning) | [Solution-2](./DSA/Backtracking/palindrome-partitioning/Solution-2.java) [JAVA](./DSA/Backtracking/palindrome-partitioning/solution.java) | ⚪ Unspecified | `Backtracking` | `2026-12-15` |
-| 0089 | [161. Pascal's Triangle I](./DSA/Arrays/pascals-triangle-i) | [JAVA](./DSA/Arrays/pascals-triangle-i/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-13` |
-| 0090 | [378. Pascal's Triangle II](./DSA/Arrays/pascals-triangle-ii) | [JAVA](./DSA/Arrays/pascals-triangle-ii/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-14` |
-| 0091 | [Pascals Triangle Iii](./DSA/Arrays/pascals-triangle-iii) | [JAVA](./DSA/Arrays/pascals-triangle-iii/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-14` |
-| 0092 | [896. Pattern 1](./DSA/General/pattern-1) | [Solution-1](./DSA/General/pattern-1/Solution-1.java) | ⚪ Unspecified | `General` | `2026-10-24` |
-| 0093 | [953. Pattern 2](./DSA/General/pattern-2) | [JAVA](./DSA/General/pattern-2/solution.java) | ⚪ Unspecified | `General` | `2026-10-24` |
-| 0094 | [975. Pattern 3](./DSA/General/pattern-3) | [JAVA](./DSA/General/pattern-3/solution.java) | ⚪ Unspecified | `General` | `2026-10-24` |
-| 0095 | [984. Pattern 4](./DSA/General/pattern-4) | [JAVA](./DSA/General/pattern-4/solution.java) | ⚪ Unspecified | `General` | `2026-10-25` |
-| 0096 | [986. Pattern 5](./DSA/General/pattern-5) | [JAVA](./DSA/General/pattern-5/solution.java) | ⚪ Unspecified | `General` | `2026-10-25` |
-| 0097 | [995. Pattern 6](./DSA/General/pattern-6) | [JAVA](./DSA/General/pattern-6/solution.java) | ⚪ Unspecified | `General` | `2026-10-25` |
-| 0098 | [222. Permutations of a String](./DSA/Recursion/permutations-of-a-string) | [Solution-2](./DSA/Recursion/permutations-of-a-string/Solution-2.java) | ⚪ Unspecified | `Recursion` | `2026-12-11` |
-| 0099 | [168. Postorder Traversal](./DSA/Trees/postorder-traversal) | [JAVA](./DSA/Trees/postorder-traversal/solution.java) | ⚪ Unspecified | `Trees` | `2026-10-26` |
-| 0100 | [166. Power Set](./DSA/General/power-set) | [JAVA](./DSA/General/power-set/solution.java) | ⚪ Unspecified | `General` | `2026-12-07` |
-| 0101 | [42. Preorder Traversal](./DSA/Trees/preorder-traversal) | [JAVA](./DSA/Trees/preorder-traversal/solution.java) | ⚪ Unspecified | `Trees` | `2026-10-26` |
-| 0102 | [Print The Matrix In Spiral Manner](./DSA/Arrays/print-the-matrix-in-spiral-manner) | [Solution-2](./DSA/Arrays/print-the-matrix-in-spiral-manner/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-10-14` |
-| 0103 | [375. Rearrange array elements by sign](./DSA/Arrays/rearrange-array-elements-by-sign) | [Solution-2](./DSA/Arrays/rearrange-array-elements-by-sign/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
-| 0104 | [938. Remove duplicates from sorted DLL](./DSA/Arrays/remove-duplicated-from-sorted-dll) | [Solution-2](./DSA/Arrays/remove-duplicated-from-sorted-dll/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-12-18` |
-| 0105 | [81. Remove Nth node from the back of the LL](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll) | [JAVA](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-15` |
-| 0106 | [820. Removing given node in Doubly Linked List](./DSA/General/removing-given-node-in-dll) | [JAVA](./DSA/General/removing-given-node-in-dll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-15` |
-| 0107 | [601. Reverse a Doubly Linked List](./DSA/Linked-List/reverse-a-doubly-linked-list) | [JAVA](./DSA/Linked-List/reverse-a-doubly-linked-list/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
-| 0108 | [3. Reverse a LL](./DSA/Linked-List/reverse-a-ll) | [JAVA](./DSA/Linked-List/reverse-a-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
-| 0109 | [101. Reverse a number](./DSA/General/reverse-a-number) | [Solution-2](./DSA/General/reverse-a-number/Solution-2.java) | 🟡 Medium | `General` | `2026-11-04` |
-| 0110 | [357. Reverse a String II](./DSA/Strings/reverse-a-string-ii) | [Solution-2](./DSA/Strings/reverse-a-string-ii/Solution-2.java) | ⚪ Unspecified | `Strings` | `2026-11-02` |
-| 0111 | [741. Reverse an array](./DSA/Arrays/reverse-an-array) | [Solution-2](./DSA/Arrays/reverse-an-array/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-11-01` |
-| 0112 | [38. Reverse LL in group of given size K](./DSA/Linked-List/reverse-ll-in-group-of-given-size-k) | [Solution-1](./DSA/Linked-List/reverse-ll-in-group-of-given-size-k/Solution-1.java) | ⚪ Unspecified | `Linked-List` | `2026-12-17` |
-| 0113 | [152. Reverse Pairs](./DSA/General/reverse-pairs) | [Solution-2](./DSA/General/reverse-pairs/Solution-2.java) | ⚪ Unspecified | `General` | `2026-12-12` |
-| 0114 | [149. Rotate a LL](./DSA/Linked-List/rotate-a-ll) | [Solution-3](./DSA/Linked-List/rotate-a-ll/Solution-3.java) | ⚪ Unspecified | `Linked-List` | `2026-12-17` |
-| 0115 | [70. Rotate matrix by 90 degrees](./DSA/Arrays/rotate-matrix-by-90-degrees) | [Solution-2](./DSA/Arrays/rotate-matrix-by-90-degrees/Solution-2.java) [JAVA](./DSA/Arrays/rotate-matrix-by-90-degrees/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-14` |
-| 0116 | [324. Rotate String](./DSA/Strings/rotate-string) | [Solution-2](./DSA/Strings/rotate-string/Solution-2.java) | ⚪ Unspecified | `Strings` | `2026-10-20` |
-| 0117 | [325. Search in 2D matrix - II](./DSA/Arrays/search-in-2d-matrix-ii) | [Solution-2](./DSA/Arrays/search-in-2d-matrix-ii/Solution-2.java) [JAVA](./DSA/Arrays/search-in-2d-matrix-ii/solution.java) | ⚪ Unspecified | `Arrays` | `2026-12-05` |
-| 0118 | [77. Search in a 2D Matrix](./DSA/Arrays/search-in-a-2d-matrix) | [Solution-2](./DSA/Arrays/search-in-a-2d-matrix/Solution-2.java) [Solution-3](./DSA/Arrays/search-in-a-2d-matrix/Solution-3.java) [JAVA](./DSA/Arrays/search-in-a-2d-matrix/solution.java) | ⚪ Unspecified | `Arrays` | `2026-11-27` |
-| 0119 | [112. Search in rotated sorted array-II](./DSA/Arrays/search-in-rotated-sorted-array-2) | [Solution-2](./DSA/Arrays/search-in-rotated-sorted-array-2/Solution-2.java) [JAVA](./DSA/Arrays/search-in-rotated-sorted-array-2/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-28` |
-| 0120 | [46. Search in rotated sorted array-I](./DSA/Arrays/search-in-rotated-sorted-array-i) | [Solution-3](./DSA/Arrays/search-in-rotated-sorted-array-i/Solution-3.java) [JAVA](./DSA/Arrays/search-in-rotated-sorted-array-i/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-28` |
-| 0121 | [255. Search insert position](./DSA/Binary-Search/search-insert-position) | [JAVA](./DSA/Binary-Search/search-insert-position/solution.java) | ⚪ Unspecified | `Binary-Search` | `2026-10-12` |
-| 0122 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [JAVA](./DSA/Arrays/search-x-in-sorted-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
-| 0123 | [742. Second Highest Occurring Element](./DSA/General/second-highest-occurring-element) | [Solution-3](./DSA/General/second-highest-occurring-element/Solution-3.java) | ⚪ Unspecified | `General` | `2026-11-06` |
-| 0124 | [695. Second Largest Element](./DSA/General/second-largest-element) | [Solution-2](./DSA/General/second-largest-element/Solution-2.java) | ⚪ Unspecified | `General` | `2026-11-29` |
-| 0125 | [110. Segregate odd and even nodes in Linked List](./DSA/Linked-List/segregate-odd-and-even-nodes-in-ll) | [JAVA](./DSA/Linked-List/segregate-odd-and-even-nodes-in-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
-| 0126 | [34. Set Matrix Zeroes](./DSA/Arrays/set-matrix-zeroes) | [Solution-2](./DSA/Arrays/set-matrix-zeroes/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-10-13` |
-| 0127 | [224. Single element in sorted array](./DSA/Arrays/single-element-in-sorted-array) | [Solution-1](./DSA/Arrays/single-element-in-sorted-array/Solution-1.java) [Solution-4](./DSA/Arrays/single-element-in-sorted-array/Solution-4.java) | ⚪ Unspecified | `Arrays` | `2026-10-29` |
-| 0128 | [778. Sort a Linked List of 0's 1's and 2's](./DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's) | [Solution-2](./DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's/Solution-2.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
-| 0129 | [36. Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [JAVA](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
-| 0130 | [Sort Characters By Frequency](./DSA/Arrays/sort-characters-by-frequency) | [JAVA](./DSA/Arrays/sort-characters-by-frequency/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-20` |
-| 0131 | [124. Sort LL](./DSA/Linked-List/sort-ll) | [JAVA](./DSA/Linked-List/sort-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
-| 0132 | [6. Subsets I](./DSA/Recursion/subsets-i) | [JAVA](./DSA/Recursion/subsets-i/solution.java) | ⚪ Unspecified | `Recursion` | `2026-12-10` |
-| 0133 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [Solution-1](./DSA/Recursion/subsets-ii/Solution-1.java) [Solution-2](./DSA/Recursion/subsets-ii/Solution-2.java) [JAVA](./DSA/Recursion/subsets-ii/solution.java) | ⚪ Unspecified | `Recursion` | `2026-12-10` |
-| 0134 | [92. Sudoku Solver](./DSA/Backtracking/sudoko-solver) | [Solution-2](./DSA/Backtracking/sudoko-solver/Solution-2.java) [JAVA](./DSA/Backtracking/sudoko-solver/solution.java) | ⚪ Unspecified | `Backtracking` | `2026-12-14` |
-| 0135 | [886. Sum of Array Elements](./DSA/Arrays/sum-of-array-elements) | [Solution-2](./DSA/Arrays/sum-of-array-elements/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-10-31` |
-| 0136 | [1. Two Sum](./DSA/Arrays/two-sum) | [Solution-2](./DSA/Arrays/two-sum/Solution-2.java) [Solution-3](./DSA/Arrays/two-sum/Solution-3.java) [Solution-4](./DSA/Arrays/two-sum/Solution-4.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
-| 0137 | [750. Upper Bound](./DSA/General/upper-bound) | [JAVA](./DSA/General/upper-bound/solution.java) | ⚪ Unspecified | `General` | `2026-10-15` |
-| 0138 | [52. Valid Anagram](./DSA/Strings/valid-anagram) | [JAVA](./DSA/Strings/valid-anagram/solution.java) | ⚪ Unspecified | `Strings` | `2026-11-03` |
+| 0047 | [235. Flattening of LL](./DSA/Linked-List/flattening-of-ll) | [Solution-2](./DSA/Linked-List/flattening-of-ll/Solution-2.java) | ⚪ Unspecified | `Linked-List` | `2026-12-18` |
+| 0048 | [899. Floor and Ceil in Sorted Array](./DSA/Arrays/floor-and-ceil-in-sorted-array) | [JAVA](./DSA/Arrays/floor-and-ceil-in-sorted-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-15` |
+| 0049 | [693. GCD of Two Numbers](./DSA/General/gcd-of-two-numbers) | [JAVA](./DSA/General/gcd-of-two-numbers/solution.java) | ⚪ Unspecified | `General` | `2026-11-19` |
+| 0050 | [924. Generate Binary Strings Without Consecutive 1s](./DSA/Strings/generate-binary-strings-without-consecutive-1s) | [Solution-1](./DSA/Strings/generate-binary-strings-without-consecutive-1s/Solution-1.java) [Solution-2](./DSA/Strings/generate-binary-strings-without-consecutive-1s/Solution-2.java) | ⚪ Unspecified | `Binary-Search` | `2026-12-09` |
+| 0051 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [Solution-2](./DSA/Recursion/generate-parentheses/Solution-2.java) | ⚪ Unspecified | `Recursion` | `2026-12-07` |
+| 0052 | [296. Highest Occurring Element in an Array](./DSA/Arrays/highest-occurring-element-in-an-array) | [Solution-3](./DSA/Arrays/highest-occurring-element-in-an-array/Solution-3.java) | ⚪ Unspecified | `Arrays` | `2026-11-01` |
+| 0053 | [32. Inorder Traversal](./DSA/Trees/inorder-traversal) | [JAVA](./DSA/Trees/inorder-traversal/solution.java) | ⚪ Unspecified | `Trees` | `2026-10-26` |
+| 0054 | [927. Insert before given node in Doubly Linked List](./DSA/General/insert-before-given-node-in-dll) | [JAVA](./DSA/General/insert-before-given-node-in-dll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-15` |
+| 0055 | [980. Insert node before head in Doubly Linked List](./DSA/General/insert-node-before-head-in-dll) | [JAVA](./DSA/General/insert-node-before-head-in-dll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-15` |
+| 0056 | [971. Insert node before (kth node) in Doubly Linked List](./DSA/General/insert-node-before-kth-node-in-dll) | [JAVA](./DSA/General/insert-node-before-kth-node-in-dll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-15` |
+| 0057 | [985. Insert node before tail in Doubly Linked List](./DSA/General/insert-node-before-tail-in-dll) | [JAVA](./DSA/General/insert-node-before-tail-in-dll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-15` |
+| 0058 | [941. Insertion at the head of Linked List](./DSA/Linked-List/insertion-at-the-head-of-ll) | [JAVA](./DSA/Linked-List/insertion-at-the-head-of-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-12` |
+| 0059 | [954. Insertion at the Kth position of Linked List](./DSA/Linked-List/insertion-at-the-kth-position-of-ll) | [Solution-2](./DSA/Linked-List/insertion-at-the-kth-position-of-ll/Solution-2.java) | ⚪ Unspecified | `Linked-List` | `2026-12-12` |
+| 0060 | [958. Insertion at the tail of Linked List](./DSA/Linked-List/insertion-at-the-tail-of-ll) | [JAVA](./DSA/Linked-List/insertion-at-the-tail-of-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-12` |
+| 0061 | [967. Insertion before the value X in Linked List](./DSA/Linked-List/insertion-before-the-value-x-in-ll) | [Solution-2](./DSA/Linked-List/insertion-before-the-value-x-in-ll/Solution-2.java) | ⚪ Unspecified | `Linked-List` | `2026-12-12` |
+| 0062 | [252. Isomorphic Strings](./DSA/Strings/isomorphic-string) | [JAVA](./DSA/Strings/isomorphic-string/solution.java) | ⚪ Unspecified | `Strings` | `2026-10-19` |
+| 0063 | [12. Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [Solution-1](./DSA/General/kadane's-algorithm/Solution-1.java) [JAVA](./DSA/General/kadane's-algorithm/solution.java) | ⚪ Unspecified | `General` | `2026-12-01` |
+| 0064 | [91. Koko eating bananas](./DSA/General/koko-eating-bananas) | [Solution-3](./DSA/General/koko-eating-bananas/Solution-3.java) | ⚪ Unspecified | `General` | `2026-11-22` |
+| 0065 | [241. Kth element of 2 sorted arrays](./DSA/Arrays/kth-element-of-2-sorted-arrays) | [Solution-3](./DSA/Arrays/kth-element-of-2-sorted-arrays/Solution-3.java) [JAVA](./DSA/Arrays/kth-element-of-2-sorted-arrays/solution.java) | ⚪ Unspecified | `Arrays` | `2026-12-04` |
+| 0066 | [367. Kth Missing Positive Number](./DSA/General/kth-missing-positive-number) | [Solution-3](./DSA/General/kth-missing-positive-number/Solution-3.java) [JAVA](./DSA/General/kth-missing-positive-number/solution.java) | ⚪ Unspecified | `General` | `2026-11-24` |
+| 0067 | [702. Largest Element](./DSA/General/largest-element) | [Solution-2](./DSA/General/largest-element/Solution-2.java) | ⚪ Unspecified | `General` | `2026-11-29` |
+| 0068 | [341. Largest Odd Number in a String](./DSA/Strings/largest-odd-number-in-a-string) | [Solution-2](./DSA/Strings/largest-odd-number-in-a-string/Solution-2.java) | ⚪ Unspecified | `Strings` | `2026-10-19` |
+| 0069 | [792. LCM of two numbers](./DSA/General/lcm-of-two-numbers) | [Solution-2](./DSA/General/lcm-of-two-numbers/Solution-2.java) | ⚪ Unspecified | `General` | `2026-11-19` |
+| 0070 | [237. Left Rotate Array by K Places](./DSA/Arrays/left-rotate-array) | [Solution-2](./DSA/Arrays/left-rotate-array/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-11-30` |
+| 0071 | [769. Length of loop in LL](./DSA/Linked-List/length-of-loop-in-ll) | [Solution-2](./DSA/Linked-List/length-of-loop-in-ll/Solution-2.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
+| 0072 | [79. Longest Common Prefix](./DSA/General/longest-common-prefix) | [Solution-3](./DSA/General/longest-common-prefix/Solution-3.java) [Solution-4](./DSA/General/longest-common-prefix/Solution-4.java) | ⚪ Unspecified | `General` | `2026-10-20` |
+| 0073 | [97. Longest Consecutive Sequence in an Array](./DSA/Arrays/longest-consecutive-sequence-in-an-array) | [Solution-3](./DSA/Arrays/longest-consecutive-sequence-in-an-array/Solution-3.java) | ⚪ Unspecified | `Arrays` | `2026-11-19` |
+| 0074 | [729. Lower Bound](./DSA/General/lower-bound-) | [JAVA](./DSA/General/lower-bound-/solution.java) | ⚪ Unspecified | `General` | `2026-10-14` |
+| 0075 | [184. M Coloring Problem](./DSA/Backtracking/m-coloring-problem) | [Solution-2](./DSA/Backtracking/m-coloring-problem/Solution-2.java) [Solution-3](./DSA/Backtracking/m-coloring-problem/Solution-3.java) | ⚪ Unspecified | `Backtracking` | `2026-12-15` |
+| 0076 | [83. Majority Element-I](./DSA/General/majority-element-i) | [JAVA](./DSA/General/majority-element-i/solution.java) | ⚪ Unspecified | `General` | `2026-10-12` |
+| 0077 | [119. Majority Element-II](./DSA/General/majority-element-ii) | [JAVA](./DSA/General/majority-element-ii/solution.java) | ⚪ Unspecified | `General` | `2026-10-22` |
+| 0078 | [48. Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [JAVA](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-23` |
+| 0079 | [27. Median of 2 sorted arrays](./DSA/Heaps/median-of-2-sorted-arrays) | [Solution-2](./DSA/Heaps/median-of-2-sorted-arrays/Solution-2.java) [JAVA](./DSA/Heaps/median-of-2-sorted-arrays/solution.java) | ⚪ Unspecified | `Heaps` | `2026-12-04` |
+| 0080 | [65. Merge two Sorted Lists](./DSA/Arrays/merge-sorted-lists-) | [JAVA](./DSA/Arrays/merge-sorted-lists-/solution.java) | ⚪ Unspecified | `Arrays` | `2026-12-16` |
+| 0081 | [1020. Merge Sorting](./DSA/Arrays/merge-sorting) | [Solution-2](./DSA/Arrays/merge-sorting/Solution-2.java) [JAVA](./DSA/Arrays/merge-sorting/solution.java) | ⚪ Unspecified | `Arrays` | `2026-12-11` |
+| 0082 | [146. Merge two sorted arrays without extra space](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space) | [Solution-2](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space/Solution-2.java) [Solution-3](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space/Solution-3.java) [JAVA](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-23` |
+| 0083 | [354. Minimum days to make M bouquets](./DSA/General/minimum-days-to-make-m-bouquets) | [Solution-3](./DSA/General/minimum-days-to-make-m-bouquets/Solution-3.java) | ⚪ Unspecified | `General` | `2026-11-23` |
+| 0084 | [76. N Queen](./DSA/General/n-queen) | [Solution-1](./DSA/General/n-queen/Solution-1.java) [Solution-2](./DSA/General/n-queen/Solution-2.java) [Solution-3](./DSA/General/n-queen/Solution-3.java) | ⚪ Unspecified | `Backtracking` | `2026-12-14` |
+| 0085 | [Next Permutation](./DSA/Recursion/next-permutation) | [JAVA](./DSA/Recursion/next-permutation/solution.java) | ⚪ Unspecified | `Recursion` | `2026-10-16` |
+| 0086 | [1049. Painter's Partition](./DSA/General/painters-partition) | [Solution-2](./DSA/General/painters-partition/Solution-2.java) | ⚪ Unspecified | `General` | `2026-11-26` |
+| 0087 | [895. Palindrome Check](./DSA/Strings/palindrome-check) | [Solution-2](./DSA/Strings/palindrome-check/Solution-2.java) | ⚪ Unspecified | `Strings` | `2026-11-02` |
+| 0088 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [Solution-2](./DSA/Strings/palindrome-number/Solution-2.java) | ⚪ Unspecified | `Strings` | `2026-11-04` |
+| 0089 | [136. Palindrome partitioning](./DSA/Backtracking/palindrome-partitioning) | [Solution-2](./DSA/Backtracking/palindrome-partitioning/Solution-2.java) [JAVA](./DSA/Backtracking/palindrome-partitioning/solution.java) | ⚪ Unspecified | `Backtracking` | `2026-12-15` |
+| 0090 | [161. Pascal's Triangle I](./DSA/Arrays/pascals-triangle-i) | [JAVA](./DSA/Arrays/pascals-triangle-i/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-13` |
+| 0091 | [378. Pascal's Triangle II](./DSA/Arrays/pascals-triangle-ii) | [JAVA](./DSA/Arrays/pascals-triangle-ii/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-14` |
+| 0092 | [Pascals Triangle Iii](./DSA/Arrays/pascals-triangle-iii) | [JAVA](./DSA/Arrays/pascals-triangle-iii/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-14` |
+| 0093 | [896. Pattern 1](./DSA/General/pattern-1) | [Solution-1](./DSA/General/pattern-1/Solution-1.java) | ⚪ Unspecified | `General` | `2026-10-24` |
+| 0094 | [953. Pattern 2](./DSA/General/pattern-2) | [JAVA](./DSA/General/pattern-2/solution.java) | ⚪ Unspecified | `General` | `2026-10-24` |
+| 0095 | [975. Pattern 3](./DSA/General/pattern-3) | [JAVA](./DSA/General/pattern-3/solution.java) | ⚪ Unspecified | `General` | `2026-10-24` |
+| 0096 | [984. Pattern 4](./DSA/General/pattern-4) | [JAVA](./DSA/General/pattern-4/solution.java) | ⚪ Unspecified | `General` | `2026-10-25` |
+| 0097 | [986. Pattern 5](./DSA/General/pattern-5) | [JAVA](./DSA/General/pattern-5/solution.java) | ⚪ Unspecified | `General` | `2026-10-25` |
+| 0098 | [995. Pattern 6](./DSA/General/pattern-6) | [JAVA](./DSA/General/pattern-6/solution.java) | ⚪ Unspecified | `General` | `2026-10-25` |
+| 0099 | [222. Permutations of a String](./DSA/Recursion/permutations-of-a-string) | [Solution-2](./DSA/Recursion/permutations-of-a-string/Solution-2.java) | ⚪ Unspecified | `Recursion` | `2026-12-11` |
+| 0100 | [168. Postorder Traversal](./DSA/Trees/postorder-traversal) | [JAVA](./DSA/Trees/postorder-traversal/solution.java) | ⚪ Unspecified | `Trees` | `2026-10-26` |
+| 0101 | [166. Power Set](./DSA/General/power-set) | [JAVA](./DSA/General/power-set/solution.java) | ⚪ Unspecified | `General` | `2026-12-07` |
+| 0102 | [42. Preorder Traversal](./DSA/Trees/preorder-traversal) | [JAVA](./DSA/Trees/preorder-traversal/solution.java) | ⚪ Unspecified | `Trees` | `2026-10-26` |
+| 0103 | [Print The Matrix In Spiral Manner](./DSA/Arrays/print-the-matrix-in-spiral-manner) | [Solution-2](./DSA/Arrays/print-the-matrix-in-spiral-manner/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-10-14` |
+| 0104 | [375. Rearrange array elements by sign](./DSA/Arrays/rearrange-array-elements-by-sign) | [Solution-2](./DSA/Arrays/rearrange-array-elements-by-sign/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
+| 0105 | [938. Remove duplicates from sorted DLL](./DSA/Arrays/remove-duplicated-from-sorted-dll) | [Solution-2](./DSA/Arrays/remove-duplicated-from-sorted-dll/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-12-18` |
+| 0106 | [81. Remove Nth node from the back of the LL](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll) | [JAVA](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-15` |
+| 0107 | [820. Removing given node in Doubly Linked List](./DSA/General/removing-given-node-in-dll) | [JAVA](./DSA/General/removing-given-node-in-dll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-15` |
+| 0108 | [601. Reverse a Doubly Linked List](./DSA/Linked-List/reverse-a-doubly-linked-list) | [JAVA](./DSA/Linked-List/reverse-a-doubly-linked-list/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
+| 0109 | [3. Reverse a LL](./DSA/Linked-List/reverse-a-ll) | [JAVA](./DSA/Linked-List/reverse-a-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
+| 0110 | [101. Reverse a number](./DSA/General/reverse-a-number) | [Solution-2](./DSA/General/reverse-a-number/Solution-2.java) | 🟡 Medium | `General` | `2026-11-04` |
+| 0111 | [357. Reverse a String II](./DSA/Strings/reverse-a-string-ii) | [Solution-2](./DSA/Strings/reverse-a-string-ii/Solution-2.java) | ⚪ Unspecified | `Strings` | `2026-11-02` |
+| 0112 | [741. Reverse an array](./DSA/Arrays/reverse-an-array) | [Solution-2](./DSA/Arrays/reverse-an-array/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-11-01` |
+| 0113 | [38. Reverse LL in group of given size K](./DSA/Linked-List/reverse-ll-in-group-of-given-size-k) | [Solution-1](./DSA/Linked-List/reverse-ll-in-group-of-given-size-k/Solution-1.java) | ⚪ Unspecified | `Linked-List` | `2026-12-17` |
+| 0114 | [152. Reverse Pairs](./DSA/General/reverse-pairs) | [Solution-2](./DSA/General/reverse-pairs/Solution-2.java) | ⚪ Unspecified | `General` | `2026-12-12` |
+| 0115 | [149. Rotate a LL](./DSA/Linked-List/rotate-a-ll) | [Solution-3](./DSA/Linked-List/rotate-a-ll/Solution-3.java) | ⚪ Unspecified | `Linked-List` | `2026-12-17` |
+| 0116 | [70. Rotate matrix by 90 degrees](./DSA/Arrays/rotate-matrix-by-90-degrees) | [Solution-2](./DSA/Arrays/rotate-matrix-by-90-degrees/Solution-2.java) [JAVA](./DSA/Arrays/rotate-matrix-by-90-degrees/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-14` |
+| 0117 | [324. Rotate String](./DSA/Strings/rotate-string) | [Solution-2](./DSA/Strings/rotate-string/Solution-2.java) | ⚪ Unspecified | `Strings` | `2026-10-20` |
+| 0118 | [325. Search in 2D matrix - II](./DSA/Arrays/search-in-2d-matrix-ii) | [Solution-2](./DSA/Arrays/search-in-2d-matrix-ii/Solution-2.java) [JAVA](./DSA/Arrays/search-in-2d-matrix-ii/solution.java) | ⚪ Unspecified | `Arrays` | `2026-12-05` |
+| 0119 | [77. Search in a 2D Matrix](./DSA/Arrays/search-in-a-2d-matrix) | [Solution-2](./DSA/Arrays/search-in-a-2d-matrix/Solution-2.java) [Solution-3](./DSA/Arrays/search-in-a-2d-matrix/Solution-3.java) [JAVA](./DSA/Arrays/search-in-a-2d-matrix/solution.java) | ⚪ Unspecified | `Arrays` | `2026-11-27` |
+| 0120 | [112. Search in rotated sorted array-II](./DSA/Arrays/search-in-rotated-sorted-array-2) | [Solution-2](./DSA/Arrays/search-in-rotated-sorted-array-2/Solution-2.java) [JAVA](./DSA/Arrays/search-in-rotated-sorted-array-2/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-28` |
+| 0121 | [46. Search in rotated sorted array-I](./DSA/Arrays/search-in-rotated-sorted-array-i) | [Solution-3](./DSA/Arrays/search-in-rotated-sorted-array-i/Solution-3.java) [JAVA](./DSA/Arrays/search-in-rotated-sorted-array-i/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-28` |
+| 0122 | [255. Search insert position](./DSA/Binary-Search/search-insert-position) | [JAVA](./DSA/Binary-Search/search-insert-position/solution.java) | ⚪ Unspecified | `Binary-Search` | `2026-10-12` |
+| 0123 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [JAVA](./DSA/Arrays/search-x-in-sorted-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
+| 0124 | [742. Second Highest Occurring Element](./DSA/General/second-highest-occurring-element) | [Solution-3](./DSA/General/second-highest-occurring-element/Solution-3.java) | ⚪ Unspecified | `General` | `2026-11-06` |
+| 0125 | [695. Second Largest Element](./DSA/General/second-largest-element) | [Solution-2](./DSA/General/second-largest-element/Solution-2.java) | ⚪ Unspecified | `General` | `2026-11-29` |
+| 0126 | [110. Segregate odd and even nodes in Linked List](./DSA/Linked-List/segregate-odd-and-even-nodes-in-ll) | [JAVA](./DSA/Linked-List/segregate-odd-and-even-nodes-in-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
+| 0127 | [34. Set Matrix Zeroes](./DSA/Arrays/set-matrix-zeroes) | [Solution-2](./DSA/Arrays/set-matrix-zeroes/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-10-13` |
+| 0128 | [224. Single element in sorted array](./DSA/Arrays/single-element-in-sorted-array) | [Solution-1](./DSA/Arrays/single-element-in-sorted-array/Solution-1.java) [Solution-4](./DSA/Arrays/single-element-in-sorted-array/Solution-4.java) | ⚪ Unspecified | `Arrays` | `2026-10-29` |
+| 0129 | [778. Sort a Linked List of 0's 1's and 2's](./DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's) | [Solution-2](./DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's/Solution-2.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
+| 0130 | [36. Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [JAVA](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
+| 0131 | [Sort Characters By Frequency](./DSA/Arrays/sort-characters-by-frequency) | [JAVA](./DSA/Arrays/sort-characters-by-frequency/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-20` |
+| 0132 | [124. Sort LL](./DSA/Linked-List/sort-ll) | [JAVA](./DSA/Linked-List/sort-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
+| 0133 | [6. Subsets I](./DSA/Recursion/subsets-i) | [JAVA](./DSA/Recursion/subsets-i/solution.java) | ⚪ Unspecified | `Recursion` | `2026-12-10` |
+| 0134 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [Solution-1](./DSA/Recursion/subsets-ii/Solution-1.java) [Solution-2](./DSA/Recursion/subsets-ii/Solution-2.java) [JAVA](./DSA/Recursion/subsets-ii/solution.java) | ⚪ Unspecified | `Recursion` | `2026-12-10` |
+| 0135 | [92. Sudoku Solver](./DSA/Backtracking/sudoko-solver) | [Solution-2](./DSA/Backtracking/sudoko-solver/Solution-2.java) [JAVA](./DSA/Backtracking/sudoko-solver/solution.java) | ⚪ Unspecified | `Backtracking` | `2026-12-14` |
+| 0136 | [886. Sum of Array Elements](./DSA/Arrays/sum-of-array-elements) | [Solution-2](./DSA/Arrays/sum-of-array-elements/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-10-31` |
+| 0137 | [1. Two Sum](./DSA/Arrays/two-sum) | [Solution-2](./DSA/Arrays/two-sum/Solution-2.java) [Solution-3](./DSA/Arrays/two-sum/Solution-3.java) [Solution-4](./DSA/Arrays/two-sum/Solution-4.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
+| 0138 | [750. Upper Bound](./DSA/General/upper-bound) | [JAVA](./DSA/General/upper-bound/solution.java) | ⚪ Unspecified | `General` | `2026-10-15` |
+| 0139 | [52. Valid Anagram](./DSA/Strings/valid-anagram) | [JAVA](./DSA/Strings/valid-anagram/solution.java) | ⚪ Unspecified | `Strings` | `2026-11-03` |
 
 ---
 
