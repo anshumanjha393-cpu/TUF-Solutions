@@ -34,6 +34,10 @@ The binary representation of 4 is "100".
 
 So if we flip all the three bits of 3 then we will reach our goal number.
 
+### Example 3:
+
+<h3 class="ProblemPanel-module__qBixIa__sectionTitle mb-0!">Example 3:</h3>
+
 Still unsure what the problem is asking ?
 
 Let’s go through a few more examples, step by step, to make it clearer.
