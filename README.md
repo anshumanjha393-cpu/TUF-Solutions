@@ -20,7 +20,7 @@
 | 0002 | [169. 4 Sum](./DSA/General/4-sum) | [Solution-2](./DSA/General/4-sum/Solution-2.java) [JAVA](./DSA/General/4-sum/solution.java) | ⚪ Unspecified | `General` | `2026-10-27` |
 | 0003 | [93. Add two numbers in Linked List](./DSA/Linked-List/add-two-numbers-in-ll) | [JAVA](./DSA/Linked-List/add-two-numbers-in-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-15` |
 | 0004 | [139. Aggressive Cows](./DSA/General/aggressive-cows) | [Solution-2](./DSA/General/aggressive-cows/Solution-2.java) [pjb](./DSA/General/aggressive-cows/pjb.java) | ⚪ Unspecified | `General` | `2026-11-25` |
-| 0005 | [104. Assign Cookies](./DSA/General/assign-cookies) | [JAVA](./DSA/General/assign-cookies/solution.java) | ⚪ Unspecified | `General` | `2026-12-20` |
+| 0005 | [104. Assign Cookies](./DSA/General/assign-cookies) | [JAVA](./DSA/General/assign-cookies/solution.java) [Solution-2](./DSA/General/assign-cookies/Solution-2.java) | ⚪ Unspecified | `General` | `2026-12-20` |
 | 0006 | [164. Balanced Paranthesis](./DSA/General/balanced-paranthesis) | [Solution-3](./DSA/General/balanced-paranthesis/Solution-3.java) | ⚪ Unspecified | `General` | `2026-12-07` |
 | 0007 | [154. Book Allocation Problem](./DSA/General/book-allocation-problem) | [Solution-3](./DSA/General/book-allocation-problem/Solution-3.java) | ⚪ Unspecified | `General` | `2026-11-26` |
 | 0008 | [467. Bubble Sort](./DSA/Arrays/bubble-sort) | [JAVA](./DSA/Arrays/bubble-sort/solution.java) | 🟡 Medium | `Arrays` | `2026-10-21` |
