@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **156** | 0 | 156 | 0 | `2026-12-22` |
+| **157** | 0 | 157 | 0 | `2026-12-22` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (156)
+### DSA (157)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -109,7 +109,7 @@
 | 0091 | [146. Merge two sorted arrays without extra space](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space) | [Solution-2](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space/Solution-2.java) [Solution-3](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space/Solution-3.java) [JAVA](./DSA/Arrays/merge-two-sorted-arrays-without-extra-space/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-23` |
 | 0092 | [377. Minimum Bit Flips to Convert Number](./DSA/Bit-Manipulation/minimum-bit-flips-to-convert-number) | [Solution-2](./DSA/Bit-Manipulation/minimum-bit-flips-to-convert-number/Solution-2.java) [JAVA](./DSA/Bit-Manipulation/minimum-bit-flips-to-convert-number/solution.java) | ⚪ Unspecified | `Bit-Manipulation` | `2026-12-19` |
 | 0093 | [354. Minimum days to make M bouquets](./DSA/General/minimum-days-to-make-m-bouquets) | [Solution-3](./DSA/General/minimum-days-to-make-m-bouquets/Solution-3.java) | ⚪ Unspecified | `General` | `2026-11-23` |
-| 0094 | [133. N meetings in one room](./DSA/Greedy/n-meetings-in-one-room) | [Solution-2](./DSA/Greedy/n-meetings-in-one-room/Solution-2.java) [JAVA](./DSA/Greedy/n-meetings-in-one-room/solution.java) [Solution-1](./DSA/Greedy/n-meetings-in-one-room/Solution-1.java) | ⚪ Unspecified | `Greedy` | `2026-12-21` |
+| 0094 | [133. N meetings in one room](./DSA/Greedy/n-meetings-in-one-room) | [Solution-1](./DSA/Greedy/n-meetings-in-one-room/Solution-1.java) [Solution-2](./DSA/Greedy/n-meetings-in-one-room/Solution-2.java) [JAVA](./DSA/Greedy/n-meetings-in-one-room/solution.java) | ⚪ Unspecified | `Greedy` | `2026-12-21` |
 | 0095 | [76. N Queen](./DSA/General/n-queen) | [Solution-1](./DSA/General/n-queen/Solution-1.java) [Solution-2](./DSA/General/n-queen/Solution-2.java) [Solution-3](./DSA/General/n-queen/Solution-3.java) | ⚪ Unspecified | `Backtracking` | `2026-12-14` |
 | 0096 | [Next Permutation](./DSA/Recursion/next-permutation) | [JAVA](./DSA/Recursion/next-permutation/solution.java) | ⚪ Unspecified | `Recursion` | `2026-10-16` |
 | 0097 | [89. Non-overlapping Intervals](./DSA/General/non-overlapping-intervals) | [Solution-2](./DSA/General/non-overlapping-intervals/Solution-2.java) | ⚪ Unspecified | `General` | `2026-12-21` |
@@ -172,6 +172,7 @@
 | 0154 | [1. Two Sum](./DSA/Arrays/two-sum) | [Solution-2](./DSA/Arrays/two-sum/Solution-2.java) [Solution-3](./DSA/Arrays/two-sum/Solution-3.java) [Solution-4](./DSA/Arrays/two-sum/Solution-4.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
 | 0155 | [750. Upper Bound](./DSA/General/upper-bound) | [JAVA](./DSA/General/upper-bound/solution.java) | ⚪ Unspecified | `General` | `2026-10-15` |
 | 0156 | [52. Valid Anagram](./DSA/Strings/valid-anagram) | [JAVA](./DSA/Strings/valid-anagram/solution.java) | ⚪ Unspecified | `Strings` | `2026-11-03` |
+| 0157 | [243. Valid Parenthesis Checker](./DSA/Recursion/valid-paranthesis-checker) | [Solution-4](./DSA/Recursion/valid-paranthesis-checker/Solution-4.java) | ⚪ Unspecified | `Recursion` | `2026-12-22` |
 
 ---
 
