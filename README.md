@@ -21,7 +21,7 @@
 | 0003 | [93. Add two numbers in Linked List](./DSA/Linked-List/add-two-numbers-in-ll) | [JAVA](./DSA/Linked-List/add-two-numbers-in-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-15` |
 | 0004 | [139. Aggressive Cows](./DSA/General/aggressive-cows) | [Solution-2](./DSA/General/aggressive-cows/Solution-2.java) [pjb](./DSA/General/aggressive-cows/pjb.java) | ⚪ Unspecified | `General` | `2026-11-25` |
 | 0005 | [104. Assign Cookies](./DSA/General/assign-cookies) | [Solution-2](./DSA/General/assign-cookies/Solution-2.java) [JAVA](./DSA/General/assign-cookies/solution.java) | ⚪ Unspecified | `General` | `2026-12-20` |
-| 0006 | [164. Balanced Paranthesis](./DSA/General/balanced-paranthesis) | [Solution-3](./DSA/General/balanced-paranthesis/Solution-3.java) | ⚪ Unspecified | `General` | `2026-12-07` |
+| 0006 | [164. Balanced Parentheses](./DSA/Recursion/balanced-paranthesis) | [Solution-3](./DSA/Recursion/balanced-paranthesis/Solution-3.java) [Solution-1](./DSA/Recursion/balanced-paranthesis/Solution-1.java) | ⚪ Unspecified | `Recursion` | `2026-12-25` |
 | 0007 | [393. Binary Subarrays With Sum](./DSA/Arrays/binary-subarrays-with-sum) | [Solution-3](./DSA/Arrays/binary-subarrays-with-sum/Solution-3.java) [JAVA](./DSA/Arrays/binary-subarrays-with-sum/solution.java) | ⚪ Unspecified | `Binary-Search` | `2026-12-24` |
 | 0008 | [154. Book Allocation Problem](./DSA/General/book-allocation-problem) | [Solution-3](./DSA/General/book-allocation-problem/Solution-3.java) | ⚪ Unspecified | `General` | `2026-11-26` |
 | 0009 | [467. Bubble Sort](./DSA/Arrays/bubble-sort) | [JAVA](./DSA/Arrays/bubble-sort/solution.java) | 🟡 Medium | `Arrays` | `2026-10-21` |
