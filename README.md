@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **179** | 0 | 179 | 0 | `2026-12-28` |
+| **180** | 0 | 180 | 0 | `2026-12-28` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (179)
+### DSA (180)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -21,7 +21,7 @@
 | 0003 | [93. Add two numbers in Linked List](./DSA/Linked-List/add-two-numbers-in-ll) | [JAVA](./DSA/Linked-List/add-two-numbers-in-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-15` |
 | 0004 | [139. Aggressive Cows](./DSA/General/aggressive-cows) | [Solution-2](./DSA/General/aggressive-cows/Solution-2.java) [pjb](./DSA/General/aggressive-cows/pjb.java) | ⚪ Unspecified | `General` | `2026-11-25` |
 | 0005 | [104. Assign Cookies](./DSA/General/assign-cookies) | [Solution-2](./DSA/General/assign-cookies/Solution-2.java) [JAVA](./DSA/General/assign-cookies/solution.java) | ⚪ Unspecified | `General` | `2026-12-20` |
-| 0006 | [164. Balanced Parentheses](./DSA/Recursion/balanced-paranthesis) | [Solution-1](./DSA/Recursion/balanced-paranthesis/Solution-1.java) [Solution-3](./DSA/Recursion/balanced-paranthesis/Solution-3.java) | ⚪ Unspecified | `Recursion` | `2026-12-25` |
+| 0006 | [164. Balanced Parentheses](./DSA/Recursion/balanced-paranthesis) | [Solution-1](./DSA/Recursion/balanced-paranthesis/Solution-1.java) | ⚪ Unspecified | `Recursion` | `2026-12-25` |
 | 0007 | [393. Binary Subarrays With Sum](./DSA/Arrays/binary-subarrays-with-sum) | [Solution-3](./DSA/Arrays/binary-subarrays-with-sum/Solution-3.java) [JAVA](./DSA/Arrays/binary-subarrays-with-sum/solution.java) | ⚪ Unspecified | `Binary-Search` | `2026-12-24` |
 | 0008 | [154. Book Allocation Problem](./DSA/General/book-allocation-problem) | [Solution-3](./DSA/General/book-allocation-problem/Solution-3.java) | ⚪ Unspecified | `General` | `2026-11-26` |
 | 0009 | [467. Bubble Sort](./DSA/Arrays/bubble-sort) | [JAVA](./DSA/Arrays/bubble-sort/solution.java) | 🟡 Medium | `Arrays` | `2026-10-21` |
@@ -189,12 +189,13 @@
 | 0171 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [Solution-1](./DSA/Recursion/subsets-ii/Solution-1.java) [Solution-2](./DSA/Recursion/subsets-ii/Solution-2.java) [JAVA](./DSA/Recursion/subsets-ii/solution.java) | ⚪ Unspecified | `Recursion` | `2026-12-10` |
 | 0172 | [92. Sudoku Solver](./DSA/Backtracking/sudoko-solver) | [Solution-2](./DSA/Backtracking/sudoko-solver/Solution-2.java) [JAVA](./DSA/Backtracking/sudoko-solver/solution.java) | ⚪ Unspecified | `Backtracking` | `2026-12-14` |
 | 0173 | [886. Sum of Array Elements](./DSA/Arrays/sum-of-array-elements) | [Solution-2](./DSA/Arrays/sum-of-array-elements/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-10-31` |
-| 0174 | [805. Swap Two Numbers](./DSA/General/swap-two-numbers) | [JAVA](./DSA/General/swap-two-numbers/solution.java) | ⚪ Unspecified | `General` | `2026-12-19` |
-| 0175 | [8. Trapping Rainwater](./DSA/General/trapping-rainwater) | [Solution-2](./DSA/General/trapping-rainwater/Solution-2.java) [Solution-3](./DSA/General/trapping-rainwater/Solution-3.java) | ⚪ Unspecified | `General` | `2026-12-28` |
-| 0176 | [1. Two Sum](./DSA/Arrays/two-sum) | [Solution-2](./DSA/Arrays/two-sum/Solution-2.java) [Solution-3](./DSA/Arrays/two-sum/Solution-3.java) [Solution-4](./DSA/Arrays/two-sum/Solution-4.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
-| 0177 | [750. Upper Bound](./DSA/General/upper-bound) | [JAVA](./DSA/General/upper-bound/solution.java) | ⚪ Unspecified | `General` | `2026-10-15` |
-| 0178 | [52. Valid Anagram](./DSA/Strings/valid-anagram) | [JAVA](./DSA/Strings/valid-anagram/solution.java) | ⚪ Unspecified | `Strings` | `2026-11-03` |
-| 0179 | [243. Valid Parenthesis Checker](./DSA/Recursion/valid-paranthesis-checker) | [Solution-4](./DSA/Recursion/valid-paranthesis-checker/Solution-4.java) | ⚪ Unspecified | `Recursion` | `2026-12-22` |
+| 0174 | [331. Sum of Subarray Minimums](./DSA/Arrays/sum-of-subarray-minimums) | [Solution-3](./DSA/Arrays/sum-of-subarray-minimums/Solution-3.java) | ⚪ Unspecified | `Arrays` | `2026-12-28` |
+| 0175 | [805. Swap Two Numbers](./DSA/General/swap-two-numbers) | [JAVA](./DSA/General/swap-two-numbers/solution.java) | ⚪ Unspecified | `General` | `2026-12-19` |
+| 0176 | [8. Trapping Rainwater](./DSA/General/trapping-rainwater) | [Solution-2](./DSA/General/trapping-rainwater/Solution-2.java) [Solution-3](./DSA/General/trapping-rainwater/Solution-3.java) | ⚪ Unspecified | `General` | `2026-12-28` |
+| 0177 | [1. Two Sum](./DSA/Arrays/two-sum) | [Solution-2](./DSA/Arrays/two-sum/Solution-2.java) [Solution-3](./DSA/Arrays/two-sum/Solution-3.java) [Solution-4](./DSA/Arrays/two-sum/Solution-4.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
+| 0178 | [750. Upper Bound](./DSA/General/upper-bound) | [JAVA](./DSA/General/upper-bound/solution.java) | ⚪ Unspecified | `General` | `2026-10-15` |
+| 0179 | [52. Valid Anagram](./DSA/Strings/valid-anagram) | [JAVA](./DSA/Strings/valid-anagram/solution.java) | ⚪ Unspecified | `Strings` | `2026-11-03` |
+| 0180 | [243. Valid Parenthesis Checker](./DSA/Recursion/valid-paranthesis-checker) | [Solution-4](./DSA/Recursion/valid-paranthesis-checker/Solution-4.java) | ⚪ Unspecified | `Recursion` | `2026-12-22` |
 
 ---
 
