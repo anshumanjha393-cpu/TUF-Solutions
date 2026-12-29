@@ -28,6 +28,10 @@ Explanation: The largest rectangle has an area of 5*3 = 15 units.
 
 <img src="https://static.takeuforward.org/content/1791829379_WfZl0HIT.webp">
 
+### Example 3:
+
+<h3 class="ProblemPanel-module__qBixIa__sectionTitle mb-0!">Example 3:</h3>
+
 Still unsure what the problem is asking ?
 
 Let’s go through a few more examples, step by step, to make it clearer.

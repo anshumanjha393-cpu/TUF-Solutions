@@ -103,7 +103,7 @@
 | 0085 | [367. Kth Missing Positive Number](./DSA/General/kth-missing-positive-number) | [Solution-3](./DSA/General/kth-missing-positive-number/Solution-3.java) [JAVA](./DSA/General/kth-missing-positive-number/solution.java) | ⚪ Unspecified | `General` | `2026-11-24` |
 | 0086 | [702. Largest Element](./DSA/General/largest-element) | [Solution-2](./DSA/General/largest-element/Solution-2.java) | ⚪ Unspecified | `General` | `2026-11-29` |
 | 0087 | [341. Largest Odd Number in a String](./DSA/Strings/largest-odd-number-in-a-string) | [Solution-2](./DSA/Strings/largest-odd-number-in-a-string/Solution-2.java) | ⚪ Unspecified | `Strings` | `2026-10-19` |
-| 0088 | [39. Largest rectangle in a histogram](./DSA/General/largest-rectangle-in-a-histogram) | [Solution-2](./DSA/General/largest-rectangle-in-a-histogram/Solution-2.java) | ⚪ Unspecified | `General` | `2026-12-29` |
+| 0088 | [39. Largest rectangle in a histogram](./DSA/General/largest-rectangle-in-a-histogram) | [Solution-2](./DSA/General/largest-rectangle-in-a-histogram/Solution-2.java) [Solution-3](./DSA/General/largest-rectangle-in-a-histogram/Solution-3.java) | ⚪ Unspecified | `General` | `2026-12-29` |
 | 0089 | [792. LCM of two numbers](./DSA/General/lcm-of-two-numbers) | [Solution-2](./DSA/General/lcm-of-two-numbers/Solution-2.java) | ⚪ Unspecified | `General` | `2026-11-19` |
 | 0090 | [237. Left Rotate Array by K Places](./DSA/Arrays/left-rotate-array) | [Solution-2](./DSA/Arrays/left-rotate-array/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-11-30` |
 | 0091 | [328. Lemonade Change](./DSA/General/lemonade-change) | [JAVA](./DSA/General/lemonade-change/solution.java) | ⚪ Unspecified | `General` | `2026-12-20` |
