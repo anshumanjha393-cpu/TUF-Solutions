@@ -6,7 +6,7 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **181** | 0 | 181 | 0 | `2026-12-28` |
+| **181** | 0 | 181 | 0 | `2026-12-29` |
 
 ---
 
@@ -190,7 +190,7 @@
 | 0172 | [92. Sudoku Solver](./DSA/Backtracking/sudoko-solver) | [Solution-2](./DSA/Backtracking/sudoko-solver/Solution-2.java) [JAVA](./DSA/Backtracking/sudoko-solver/solution.java) | ⚪ Unspecified | `Backtracking` | `2026-12-14` |
 | 0173 | [886. Sum of Array Elements](./DSA/Arrays/sum-of-array-elements) | [Solution-2](./DSA/Arrays/sum-of-array-elements/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-10-31` |
 | 0174 | [331. Sum of Subarray Minimums](./DSA/Arrays/sum-of-subarray-minimums) | [Solution-3](./DSA/Arrays/sum-of-subarray-minimums/Solution-3.java) | ⚪ Unspecified | `Arrays` | `2026-12-28` |
-| 0175 | [359. Sum of Subarray Ranges](./DSA/Stack-Queue/sum-of-subarray-ranges) | [JAVA](./DSA/Stack-Queue/sum-of-subarray-ranges/solution.java) | ⚪ Unspecified | `Stack-Queue` | `2026-12-28` |
+| 0175 | [359. Sum of Subarray Ranges](./DSA/Stack-Queue/sum-of-subarray-ranges) | [JAVA](./DSA/Stack-Queue/sum-of-subarray-ranges/solution.java) [Solution-2](./DSA/Stack-Queue/sum-of-subarray-ranges/Solution-2.java) | ⚪ Unspecified | `Stack-Queue` | `2026-12-29` |
 | 0176 | [805. Swap Two Numbers](./DSA/General/swap-two-numbers) | [JAVA](./DSA/General/swap-two-numbers/solution.java) | ⚪ Unspecified | `General` | `2026-12-19` |
 | 0177 | [8. Trapping Rainwater](./DSA/General/trapping-rainwater) | [Solution-2](./DSA/General/trapping-rainwater/Solution-2.java) [Solution-3](./DSA/General/trapping-rainwater/Solution-3.java) | ⚪ Unspecified | `General` | `2026-12-28` |
 | 0178 | [1. Two Sum](./DSA/Arrays/two-sum) | [Solution-2](./DSA/Arrays/two-sum/Solution-2.java) [Solution-3](./DSA/Arrays/two-sum/Solution-3.java) [Solution-4](./DSA/Arrays/two-sum/Solution-4.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
