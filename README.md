@@ -188,7 +188,7 @@
 | 0170 | [36. Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [JAVA](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
 | 0171 | [Sort Characters By Frequency](./DSA/Arrays/sort-characters-by-frequency) | [JAVA](./DSA/Arrays/sort-characters-by-frequency/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-20` |
 | 0172 | [124. Sort LL](./DSA/Linked-List/sort-ll) | [JAVA](./DSA/Linked-List/sort-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
-| 0173 | [217. Stock span problem](./DSA/General/stock-span-problem) | [Solution-2](./DSA/General/stock-span-problem/Solution-2.java) | ⚪ Unspecified | `General` | `2026-12-30` |
+| 0173 | [217. Stock span problem](./DSA/General/stock-span-problem) | [Solution-2](./DSA/General/stock-span-problem/Solution-2.java) [Solution-3](./DSA/General/stock-span-problem/Solution-3.java) | ⚪ Unspecified | `General` | `2026-12-30` |
 | 0174 | [292. Subarrays with K Different Integers](./DSA/Arrays/subarrays-with-k-different-integers) | [Solution-3](./DSA/Arrays/subarrays-with-k-different-integers/Solution-3.java) | ⚪ Unspecified | `Arrays` | `2026-12-24` |
 | 0175 | [6. Subsets I](./DSA/Recursion/subsets-i) | [JAVA](./DSA/Recursion/subsets-i/solution.java) | ⚪ Unspecified | `Recursion` | `2026-12-10` |
 | 0176 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [Solution-1](./DSA/Recursion/subsets-ii/Solution-1.java) [Solution-2](./DSA/Recursion/subsets-ii/Solution-2.java) [JAVA](./DSA/Recursion/subsets-ii/solution.java) | ⚪ Unspecified | `Recursion` | `2026-12-10` |
