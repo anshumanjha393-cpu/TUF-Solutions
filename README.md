@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **185** | 0 | 185 | 0 | `2026-12-30` |
+| **186** | 0 | 186 | 0 | `2026-12-30` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (185)
+### DSA (186)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -188,19 +188,20 @@
 | 0170 | [36. Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [JAVA](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
 | 0171 | [Sort Characters By Frequency](./DSA/Arrays/sort-characters-by-frequency) | [JAVA](./DSA/Arrays/sort-characters-by-frequency/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-20` |
 | 0172 | [124. Sort LL](./DSA/Linked-List/sort-ll) | [JAVA](./DSA/Linked-List/sort-ll/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
-| 0173 | [292. Subarrays with K Different Integers](./DSA/Arrays/subarrays-with-k-different-integers) | [Solution-3](./DSA/Arrays/subarrays-with-k-different-integers/Solution-3.java) | ⚪ Unspecified | `Arrays` | `2026-12-24` |
-| 0174 | [6. Subsets I](./DSA/Recursion/subsets-i) | [JAVA](./DSA/Recursion/subsets-i/solution.java) | ⚪ Unspecified | `Recursion` | `2026-12-10` |
-| 0175 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [Solution-1](./DSA/Recursion/subsets-ii/Solution-1.java) [Solution-2](./DSA/Recursion/subsets-ii/Solution-2.java) [JAVA](./DSA/Recursion/subsets-ii/solution.java) | ⚪ Unspecified | `Recursion` | `2026-12-10` |
-| 0176 | [92. Sudoku Solver](./DSA/Backtracking/sudoko-solver) | [Solution-2](./DSA/Backtracking/sudoko-solver/Solution-2.java) [JAVA](./DSA/Backtracking/sudoko-solver/solution.java) | ⚪ Unspecified | `Backtracking` | `2026-12-14` |
-| 0177 | [886. Sum of Array Elements](./DSA/Arrays/sum-of-array-elements) | [Solution-2](./DSA/Arrays/sum-of-array-elements/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-10-31` |
-| 0178 | [331. Sum of Subarray Minimums](./DSA/Arrays/sum-of-subarray-minimums) | [Solution-3](./DSA/Arrays/sum-of-subarray-minimums/Solution-3.java) | ⚪ Unspecified | `Arrays` | `2026-12-28` |
-| 0179 | [359. Sum of Subarray Ranges](./DSA/Stack-Queue/sum-of-subarray-ranges) | [Solution-2](./DSA/Stack-Queue/sum-of-subarray-ranges/Solution-2.java) [JAVA](./DSA/Stack-Queue/sum-of-subarray-ranges/solution.java) | ⚪ Unspecified | `Stack-Queue` | `2026-12-29` |
-| 0180 | [805. Swap Two Numbers](./DSA/General/swap-two-numbers) | [JAVA](./DSA/General/swap-two-numbers/solution.java) | ⚪ Unspecified | `General` | `2026-12-19` |
-| 0181 | [8. Trapping Rainwater](./DSA/General/trapping-rainwater) | [Solution-2](./DSA/General/trapping-rainwater/Solution-2.java) [Solution-3](./DSA/General/trapping-rainwater/Solution-3.java) | ⚪ Unspecified | `General` | `2026-12-28` |
-| 0182 | [1. Two Sum](./DSA/Arrays/two-sum) | [Solution-2](./DSA/Arrays/two-sum/Solution-2.java) [Solution-3](./DSA/Arrays/two-sum/Solution-3.java) [Solution-4](./DSA/Arrays/two-sum/Solution-4.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
-| 0183 | [750. Upper Bound](./DSA/General/upper-bound) | [JAVA](./DSA/General/upper-bound/solution.java) | ⚪ Unspecified | `General` | `2026-10-15` |
-| 0184 | [52. Valid Anagram](./DSA/Strings/valid-anagram) | [JAVA](./DSA/Strings/valid-anagram/solution.java) | ⚪ Unspecified | `Strings` | `2026-11-03` |
-| 0185 | [243. Valid Parenthesis Checker](./DSA/Recursion/valid-paranthesis-checker) | [Solution-4](./DSA/Recursion/valid-paranthesis-checker/Solution-4.java) | ⚪ Unspecified | `Recursion` | `2026-12-22` |
+| 0173 | [217. Stock span problem](./DSA/General/stock-span-problem) | [Solution-2](./DSA/General/stock-span-problem/Solution-2.java) | ⚪ Unspecified | `General` | `2026-12-30` |
+| 0174 | [292. Subarrays with K Different Integers](./DSA/Arrays/subarrays-with-k-different-integers) | [Solution-3](./DSA/Arrays/subarrays-with-k-different-integers/Solution-3.java) | ⚪ Unspecified | `Arrays` | `2026-12-24` |
+| 0175 | [6. Subsets I](./DSA/Recursion/subsets-i) | [JAVA](./DSA/Recursion/subsets-i/solution.java) | ⚪ Unspecified | `Recursion` | `2026-12-10` |
+| 0176 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [Solution-1](./DSA/Recursion/subsets-ii/Solution-1.java) [Solution-2](./DSA/Recursion/subsets-ii/Solution-2.java) [JAVA](./DSA/Recursion/subsets-ii/solution.java) | ⚪ Unspecified | `Recursion` | `2026-12-10` |
+| 0177 | [92. Sudoku Solver](./DSA/Backtracking/sudoko-solver) | [Solution-2](./DSA/Backtracking/sudoko-solver/Solution-2.java) [JAVA](./DSA/Backtracking/sudoko-solver/solution.java) | ⚪ Unspecified | `Backtracking` | `2026-12-14` |
+| 0178 | [886. Sum of Array Elements](./DSA/Arrays/sum-of-array-elements) | [Solution-2](./DSA/Arrays/sum-of-array-elements/Solution-2.java) | ⚪ Unspecified | `Arrays` | `2026-10-31` |
+| 0179 | [331. Sum of Subarray Minimums](./DSA/Arrays/sum-of-subarray-minimums) | [Solution-3](./DSA/Arrays/sum-of-subarray-minimums/Solution-3.java) | ⚪ Unspecified | `Arrays` | `2026-12-28` |
+| 0180 | [359. Sum of Subarray Ranges](./DSA/Stack-Queue/sum-of-subarray-ranges) | [Solution-2](./DSA/Stack-Queue/sum-of-subarray-ranges/Solution-2.java) [JAVA](./DSA/Stack-Queue/sum-of-subarray-ranges/solution.java) | ⚪ Unspecified | `Stack-Queue` | `2026-12-29` |
+| 0181 | [805. Swap Two Numbers](./DSA/General/swap-two-numbers) | [JAVA](./DSA/General/swap-two-numbers/solution.java) | ⚪ Unspecified | `General` | `2026-12-19` |
+| 0182 | [8. Trapping Rainwater](./DSA/General/trapping-rainwater) | [Solution-2](./DSA/General/trapping-rainwater/Solution-2.java) [Solution-3](./DSA/General/trapping-rainwater/Solution-3.java) | ⚪ Unspecified | `General` | `2026-12-28` |
+| 0183 | [1. Two Sum](./DSA/Arrays/two-sum) | [Solution-2](./DSA/Arrays/two-sum/Solution-2.java) [Solution-3](./DSA/Arrays/two-sum/Solution-3.java) [Solution-4](./DSA/Arrays/two-sum/Solution-4.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
+| 0184 | [750. Upper Bound](./DSA/General/upper-bound) | [JAVA](./DSA/General/upper-bound/solution.java) | ⚪ Unspecified | `General` | `2026-10-15` |
+| 0185 | [52. Valid Anagram](./DSA/Strings/valid-anagram) | [JAVA](./DSA/Strings/valid-anagram/solution.java) | ⚪ Unspecified | `Strings` | `2026-11-03` |
+| 0186 | [243. Valid Parenthesis Checker](./DSA/Recursion/valid-paranthesis-checker) | [Solution-4](./DSA/Recursion/valid-paranthesis-checker/Solution-4.java) | ⚪ Unspecified | `Recursion` | `2026-12-22` |
 
 ---
 
