@@ -185,7 +185,7 @@
 | 0167 | [63. Single Number - I](./DSA/Bit-Manipulation/single-number---i) | [JAVA](./DSA/Bit-Manipulation/single-number---i/solution.java) | ⚪ Unspecified | `Bit-Manipulation` | `2026-12-19` |
 | 0168 | [225. Single Number - II](./DSA/Bit-Manipulation/single-number---ii) | [JAVA](./DSA/Bit-Manipulation/single-number---ii/solution.java) | ⚪ Unspecified | `Bit-Manipulation` | `2026-12-20` |
 | 0169 | [346. Single Number - III](./DSA/Bit-Manipulation/single-number---iii) | [JAVA](./DSA/Bit-Manipulation/single-number---iii/solution.java) | ⚪ Unspecified | `Bit-Manipulation` | `2026-12-20` |
-| 0170 | [57. Sliding Window Maximum](./DSA/Sliding-Window/sliding-window-maximum) | [Solution-3](./DSA/Sliding-Window/sliding-window-maximum/Solution-3.java) | ⚪ Unspecified | `Sliding-Window` | `2026-12-31` |
+| 0170 | [57. Sliding Window Maximum](./DSA/Sliding-Window/sliding-window-maximum) | [Solution-3](./DSA/Sliding-Window/sliding-window-maximum/Solution-3.java) [Solution-2](./DSA/Sliding-Window/sliding-window-maximum/Solution-2.java) | ⚪ Unspecified | `Sliding-Window` | `2026-12-31` |
 | 0171 | [778. Sort a Linked List of 0's 1's and 2's](./DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's) | [Solution-2](./DSA/Linked-List/sort-a-ll-of-0's-1's-and-2's/Solution-2.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
 | 0172 | [36. Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [JAVA](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-12` |
 | 0173 | [Sort Characters By Frequency](./DSA/Arrays/sort-characters-by-frequency) | [JAVA](./DSA/Arrays/sort-characters-by-frequency/solution.java) | ⚪ Unspecified | `Arrays` | `2026-10-20` |
