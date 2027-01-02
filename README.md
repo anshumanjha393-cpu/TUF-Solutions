@@ -28,7 +28,7 @@
 | 0010 | [467. Bubble Sort](./DSA/Arrays/bubble-sort) | [JAVA](./DSA/Arrays/bubble-sort/solution.java) | 🟡 Medium | `Arrays` | `2026-10-21` |
 | 0011 | [258. Candy](./DSA/General/candy) | [Solution-1](./DSA/General/candy/Solution-1.java) | ⚪ Unspecified | `General` | `2026-12-22` |
 | 0012 | [297. Capacity to Ship Packages Within D Days](./DSA/General/capacity-to-ship-packages-within-d-days) | [Solution-2](./DSA/General/capacity-to-ship-packages-within-d-days/Solution-2.java) | ⚪ Unspecified | `General` | `2026-11-24` |
-| 0013 | [53. Check for balanced binary tree](./DSA/Trees/check-for-balanced-binary-tree) | [Solution-2](./DSA/Trees/check-for-balanced-binary-tree/Solution-2.java) | ⚪ Unspecified | `Trees` | `2027-01-02` |
+| 0013 | [53. Check for balanced binary tree](./DSA/Trees/check-for-balanced-binary-tree) | [Solution-2](./DSA/Trees/check-for-balanced-binary-tree/Solution-2.java) [Solution-3](./DSA/Trees/check-for-balanced-binary-tree/Solution-3.java) | ⚪ Unspecified | `Trees` | `2027-01-02` |
 | 0014 | [289. Check if a Number is Power of 2 or Not](./DSA/General/check-if-a-number-is-power-of-2-or-not) | [JAVA](./DSA/General/check-if-a-number-is-power-of-2-or-not/solution.java) | ⚪ Unspecified | `General` | `2026-12-19` |
 | 0015 | [198. Check if LL is palindrome or not](./DSA/Linked-List/check-if-ll-is-palindrome-or-not) | [JAVA](./DSA/Linked-List/check-if-ll-is-palindrome-or-not/solution.java) | ⚪ Unspecified | `Linked-List` | `2026-12-16` |
 | 0016 | [278. Check if String is Palindrome or Not](./DSA/Strings/check-if-string-is-palindrome-or-not-) | [JAVA](./DSA/Strings/check-if-string-is-palindrome-or-not-/solution.java) | ⚪ Unspecified | `Strings` | `2026-12-06` |
